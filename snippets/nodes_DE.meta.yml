@@ -7,20 +7,12 @@ proxies:
   sni: 03e488t.es9.h1clayd.click
   tls: false
   type: hysteria2
-- name: 🇩🇪234386 | ⚡️Telegram = t.me/L...
-  password: 2691cbe7c20cced8b0aeb12c812d09077e5b3eec7669fb8f
+- name: 🇩🇪 1@exclavevpn
+  password: 89a4df1a-9b59-42e9-8dea-f859b0161d29
   port: 443
-  server: 144.31.148.87
+  server: node.codyplus.app
   skip-cert-verify: true
-  sni: replay.wwwinternetvideo.click
-  tls: false
-  type: hysteria2
-- name: 🇩🇪DE-🚀@VPNine1
-  password: 5fae7807-ade8-487e-94b5-7e4030c26b0f
-  port: 443
-  server: 94.249.225.71
-  skip-cert-verify: true
-  sni: nl2.nuvoryxdata.com
+  sni: node.unlocknet.store
   tls: false
   type: hysteria2
 - name: DE_speednode_0003
