@@ -119,16 +119,6 @@ proxies:
   sni: 171.22.183.158
   tls: false
   type: hysteria2
-- name: '@meliproxyy'
-  obfs: salamander
-  obfs-password: fbc3a41c559ee748addc954c9528734684c2235f486fed5d
-  password: '1798449136'
-  port: 443
-  server: 84.38.185.57
-  skip-cert-verify: true
-  sni: us3.lumacache.com
-  tls: false
-  type: hysteria2
 - name: 🚹97@v2ray_configs_pools
   password: 2c366360-0333-4738-9423-6d5b378e3594
   port: 443
@@ -224,16 +214,6 @@ proxies:
   sni: de2.jey.cc.cd
   tls: false
   type: hysteria2
-- name: '@meliproxyy #1'
-  obfs: salamander
-  obfs-password: 4c4140ccb4e89dafc64f531869838f1c
-  password: Vpndanger
-  port: 443
-  server: 45.38.19.76
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: false
-  type: hysteria2
 - name: '@KAFING_2'
   obfs: salamander
   obfs-password: '@JavidnamanIran-Javid-SHAH-KingRezaPahlavi'
@@ -269,6 +249,14 @@ proxies:
   port: 443
   server: 50.7.38.243
   sni: promo.betust.net
+  tls: false
+  type: hysteria2
+- name: 🇩🇪250440 | ⚡️Telegram = t.me/S...
+  password: f50c6965-df53-46fb-8015-bb7633af6835
+  port: 57733
+  server: 45.132.245.195
+  skip-cert-verify: true
+  sni: qq.edgeo.site
   tls: false
   type: hysteria2
 - name: '@OutlineReleasedKey #3'

@@ -1,4 +1,12 @@
 proxies:
+- name: 🇩🇪250440 | ⚡️Telegram = t.me/S...
+  password: f50c6965-df53-46fb-8015-bb7633af6835
+  port: 57733
+  server: 45.132.245.195
+  skip-cert-verify: true
+  sni: qq.edgeo.site
+  tls: false
+  type: hysteria2
 - name: DE_speednode_0003
   password: None
   port: 443
